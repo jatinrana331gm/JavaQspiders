@@ -1,0 +1,18 @@
+package concepts3;
+
+//Abstract base class
+public abstract class Syst {
+ abstract void quality();
+ abstract void speed();
+}
+
+abstract class L extends Syst{
+public void quality() {
+	System.out.println("regr");
+}
+    public static void main(String[] args) {
+       
+
+    }
+
+}

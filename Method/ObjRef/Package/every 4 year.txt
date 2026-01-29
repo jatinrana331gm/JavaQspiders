@@ -1,0 +1,10 @@
+every 4 year
+every centuary year not year 
+4th centuary year 
+
+
+if(year % 4 ==0 && year %100 !=0 && year % 400 m==0){
+
+
+
+}

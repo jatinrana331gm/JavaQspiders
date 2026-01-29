@@ -1,0 +1,13 @@
+package Abstraction;
+
+public class Employees {
+private String name="Rahul Rana";
+private int id = 101;
+private String Address="Gurugram";
+private int salary;
+private int bonus;
+
+public int getname( ) {
+	
+}
+}

@@ -1,0 +1,17 @@
+package Constructor.simple;
+
+public class Const {
+
+    int age = 24;
+    String name = "Vishal";
+
+    // Default constructor (no void)
+    public Const() {
+        System.out.println(age);
+        System.out.println(name);
+    }
+
+    public static void main(String[] args) {
+        Const c = new Const(); // Constructor called automatically
+    }
+}

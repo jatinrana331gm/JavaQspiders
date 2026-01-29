@@ -1,0 +1,13 @@
+int a= 1;
+
+while(tru)
+sop(a);
+a = a+1;
+
+or a+=2;
+a++
+++a
+a =a +2;
+
+
+

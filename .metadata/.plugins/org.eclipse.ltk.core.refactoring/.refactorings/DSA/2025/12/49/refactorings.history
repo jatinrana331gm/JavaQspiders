@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;Armstrong.ArmString.java&apos; to &apos;ArmStrong.java&apos;&#x0D;&#x0A;- Original project: &apos;DSA&apos;&#x0D;&#x0A;- Original element: &apos;Armstrong.ArmString.java&apos;&#x0D;&#x0A;- Renamed element: &apos;Armstrong.ArmStrong.java&apos;" description="Rename compilation unit &apos;ArmString.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;Armstrong{ArmString.java" name="ArmStrong.java" references="false" stamp="1764570586509" version="1.0"/>
+</session>

@@ -1,0 +1,42 @@
+package Abstraction;
+
+public class Employees {
+private String name;
+private int id ;
+private String Address;
+private int salary;
+private int bonus;
+
+public String getname( ) {
+	return name;
+}
+public int getid() {
+	return id;
+}
+public String getAddress() {
+	return Address;
+}
+public int getsalary() {
+	return salary;
+}
+public int bonus() {
+	return bonus;
+}
+
+public void setname(String name) {
+	this.name =name;
+}
+public void setide(int id) {
+	this.id =id;
+}
+public void setAddress(String Address) {
+	this.Address =Address;
+}
+public void setsalary(int salary) {
+	this.salary =salary;
+}
+public void setbonus(int bonus) {
+	this.bonus =bonus;
+}
+
+} 

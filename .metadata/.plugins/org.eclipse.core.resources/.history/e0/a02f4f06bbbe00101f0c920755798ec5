@@ -1,0 +1,18 @@
+package com.tcs.amazon.home;
+
+public class Home {
+
+	//static variable
+	//non static var.
+	
+	//static method
+	
+	//non static method 
+	public static void main(String[]args) {
+		
+		System.out.println("hy");
+		System.out.println("hello");
+		
+	}
+	
+}

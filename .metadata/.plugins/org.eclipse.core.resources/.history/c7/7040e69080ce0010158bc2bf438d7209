@@ -1,0 +1,38 @@
+import java.util.Scanner;
+
+public class Armstrong {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter number: ");
+        int num = sc.nextInt();
+
+        int temp = num;
+        
+        // -------- Count digits --------
+        int count = 0;
+        for (int i = num; i > 0; i = i / 10) {
+            count++;
+        }
+
+        // -------- Armstrong sum --------
+        int sum = 0;
+        for (int i = temp; i > 0; i = i / 10) {
+            int digit = i % 10;
+
+            int pow = 1;
+            for (int j = 1; j <= count; j++) {
+                pow = pow * digit;   // digit^count
+            }
+
+            sum = sum + pow;
+        }
+
+        // -------- Check Armstrong --------
+        if (sum == num) {
+            System.out.println("Armstrong Number");
+        } else {
+            System.out.println("Not Armstrong");
+        }
+    }
+}

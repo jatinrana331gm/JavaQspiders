@@ -1,0 +1,11 @@
+package Constructor.simple;
+
+public class Const {
+int age =24;
+String name = "vishal";
+	public static void main(String[] args) {
+		
+
+	}
+
+}

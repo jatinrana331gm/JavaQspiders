@@ -1,0 +1,42 @@
+package concepts3;
+
+public abstract  class Computer {           // use abstract 
+abstract void quality();                       //use abstract nahi to error hoga
+abstract void speed();
+}
+
+class P extends Computer{
+	public void quality() {
+		System.out.println("good quality");
+	}
+	public void speed() {
+		System.out.println("fast speed");
+	}
+	// normal methods
+	public void m2(int a,int b){
+		System.out.println(a+b);
+	}
+	
+	class I extends Computer {
+	    public void quality() { 
+	    	System.out.println("I quality");
+	    	}
+	    public void speed() {
+	    	System.out.println("I speed");
+	    	}
+	
+
+	public static void main(String[]args) {
+		Computer e = new P();
+		e.quality();
+		e.speed();
+		
+		P n = new P();
+		n.m2(24, 450);
+		
+		
+		
+	
+		
+	}}
+}

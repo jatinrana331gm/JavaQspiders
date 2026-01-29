@@ -1,0 +1,12 @@
+package concepts3;
+
+//Abstract base class
+public abstract class Users {
+ abstract void quality();
+ abstract void speed();
+}
+    public static void main(String[] args) {
+       
+
+    }
+

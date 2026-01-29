@@ -1,0 +1,50 @@
+package concepts3;
+
+// Abstract base class
+public abstract class Computer {
+    abstract void quality();
+    abstract void speed();
+}
+
+// Concrete class
+class P extends Computer {
+
+    public void quality() {
+        System.out.println("good quality");
+    }
+
+    public void speed() {
+        System.out.println("fast speed");
+    }
+
+    public void m2(int a, int b) {
+        System.out.println(a + b);
+    }
+
+    // Inner class Laptop (concrete)
+    class Laptop extends Computer {
+        public void quality() {
+            System.out.println("Laptop quality");
+        }
+
+        public void speed() {
+            System.out.println("Laptop speed");
+        }
+    }
+
+    public static void main(String[] args) {
+        // P instance
+        P p = new P();
+
+        // Call methods of P
+        Computer e = p;
+        e.quality();
+        e.speed();
+        p.m2(24, 450);
+
+        // Create inner Laptop instance
+        P.Laptop lap = p.new Laptop();
+        lap.quality();
+        lap.speed();
+    }
+}

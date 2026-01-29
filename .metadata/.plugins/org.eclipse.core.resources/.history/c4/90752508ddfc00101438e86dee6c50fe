@@ -1,0 +1,20 @@
+package Pattern;
+
+public class Gap2DecresePatetern {
+	public static void main(String[] args) {
+
+		int n = 7;
+		int m = n - 2;
+		for (int i = 1; i <= n; i++) {
+
+			for (int j = i; j <= n; j++) {
+				System.out.print("i" + " ");
+			}
+			for (int k = i; k <= n; k++) {
+				System.out.print(" ");
+			}
+			System.out.println();
+		}
+
+	}
+}
